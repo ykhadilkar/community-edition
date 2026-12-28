@@ -11,7 +11,7 @@ require (
 	gopkg.in/yaml.v3 v3.0.0-20210107192922-496545a6307b // indirect
 	k8s.io/api v0.21.3
 	k8s.io/apimachinery v0.21.3 // indirect
-	k8s.io/client-go v0.21.3
+	k8s.io/client-go v0.35.12
 	k8s.io/klog v0.3.1 // indirect
 	sigs.k8s.io/e2e-framework v0.0.2
 )
